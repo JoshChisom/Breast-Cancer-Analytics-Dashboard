@@ -64,10 +64,11 @@ Examines the reported death rate of 19.76% to provide an overview of patient out
 - Encourage regular reporting to support healthcare performance monitoring.
 
 ## Tools and Technologies
-
-- Data Analysis
-- Data Visualization
-- Dashboard Development
+- **SQL:** Data cleaning, data preparation, Data transformation and preliminary analysis.
+- **Tableau:** Interactive dashboard development and data visualization.
+- **Calculated fields:** Creating calculated measures and KPIs, including total cases and death rate.
+- **Data Analytics:** Patient status analysis, tumour stage analysis, and surgery distribution analysis.
+- **Data Visualization:** KPI cards, doughnut charts, bar charts, and interactive filters.
 
 ## Project Outcome
 
